@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f7;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    width: 45%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.service-card h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ✅ Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .service-card {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Our Services</h1>
+
+<div class="services-container">
+
+    <div class="service-card">
+        <h2>Web Development</h2>
+        <p>We build responsive and user-friendly websites using modern technologies like HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="service-card">
+        <h2>Mobile App Design</h2>
+        <p>We create attractive and functional UI designs for mobile apps to ensure a smooth user experience.</p>
+    </div>
+
+    <div class="service-card">
+        <h2>Digital Marketing</h2>
+        <p>Boost your business with SEO, social media marketing, and brand-focused digital strategies.</p>
+    </div>
+
+    <div class="service-card">
+        <h2>Graphic Designing</h2>
+        <p>Creative posters, logos, banners, and branding materials designed professionally for your business.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
